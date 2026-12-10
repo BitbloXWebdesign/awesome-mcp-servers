@@ -438,6 +438,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img height="12" width="12" src="https://cdn.zapier.com/zapier/images/favicon.ico" alt="Zapier Logo" /> [Zapier](https://zapier.com/mcp) - Connect your AI Agents to 8,000 apps instantly.
 
 <br />
+- [BitbloX Remote MCP Server](https://github.com/BitbloXWebdesign/bitblox-mcp-server) - Zero-install Streamable HTTP MCP server (`https://mcp.bitblox.nl/mcp`) providing live domain DNS/SPF/DMARC security audits, aggregated remote tech jobs, global news search, and live sports scoreboards.
 
 ## 💬 <a name="language"></a>Language & Translation
 
